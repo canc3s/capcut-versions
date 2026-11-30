@@ -2,6 +2,31 @@
  "schema": 1,
  "entries": [
   {
+   "id": "jianying-win-x64-11.9.2.14929",
+   "product": "jianying",
+   "platform": "win-x64",
+   "version": "11.9.2.14929",
+   "url": "https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_2_14929_jianyingpro_0_creatortool.exe",
+   "size": 996085896,
+   "sha256": "cf9e513a448c69576e5491a0c2c534dd1546e2d775cdb7e59758a62b9bb9350c",
+   "release_date": "2026-11-29",
+   "source": "winget",
+   "asset_name": "Jianying_11_9_2_14929_jianyingpro_0_creatortool.exe",
+   "first_seen": "2026-11-30",
+   "released": true,
+   "dead": false,
+   "alternates": [
+    {
+     "source": "winget",
+     "url": "https://lf6-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_2_14929_jianyingpro_0_creatortool.exe",
+     "sha256": "CF9E513A448C69576E5491A0C2C534DD1546E2D775CDB7E59758A62B9BB9350C",
+     "size": null
+    }
+   ],
+   "last_seen": "2026-11-30",
+   "http_status": 206
+  },
+  {
    "id": "jianying-win-x64-11.9.1.14906",
    "product": "jianying",
    "platform": "win-x64",
@@ -92,7 +117,7 @@
      "size": 1008696008
     }
    ],
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "id": "jianying-win-x64-11.7.0.14652",
@@ -3357,7 +3382,7 @@
     }
    ],
    "http_status": 0,
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "id": "jianying-win-arm64-11.7.0.14652",
@@ -3399,7 +3424,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "http_status": 0
   },
   {
@@ -3417,7 +3442,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "http_status": 0
   },
   {
@@ -3435,7 +3460,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "http_status": 0
   },
   {
@@ -3797,7 +3822,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "http_status": 206
   },
   {
@@ -3815,7 +3840,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "http_status": 206
   },
   {
@@ -7834,7 +7859,7 @@
     }
    ],
    "http_status": 206,
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "id": "capcut-win-arm64-9.8.0.4213",
@@ -7869,7 +7894,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "http_status": 206
   },
   {
@@ -7913,7 +7938,24 @@
     }
    ],
    "http_status": 206,
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
+  },
+  {
+   "id": "capcut-mac-10.0.0-beta1.4866",
+   "product": "capcut",
+   "platform": "mac",
+   "version": "10.0.0-beta1.4866",
+   "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0-beta1_4866_capcutpc_beta_creatortool_nosandbox.dmg",
+   "size": 1440155888,
+   "sha256": "41c0baacd69c471ac22cf5e29bdfa7f5ddc664a728782b2dba7e2304842d2481",
+   "release_date": null,
+   "source": "capcut-settings",
+   "asset_name": "CapCut_10_0_0-beta1_4866_capcutpc_beta_creatortool_nosandbox.dmg",
+   "first_seen": "2026-11-30",
+   "released": true,
+   "dead": false,
+   "alternates": [],
+   "http_status": 206
   },
   {
    "id": "capcut-mac-9.9.5-beta1.4830",
@@ -7931,7 +7973,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-11-29"
+   "last_seen": "2026-11-30"
   },
   {
    "id": "capcut-mac-9.9.0.4841",
@@ -7948,7 +7990,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "http_status": 206
   },
   {
@@ -8377,5 +8419,5 @@
    "http_status": 206
   }
  ],
- "updated_at": "2026-11-29T18:51:09Z"
+ "updated_at": "2026-11-30T23:42:22Z"
 }

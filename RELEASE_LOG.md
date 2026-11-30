@@ -5,10 +5,11 @@
 
 ## 剪映 (国内版)
 
-### Windows x64 (123)
+### Windows x64 (124)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-29 | **11.9.2.14929** | 949.9 MiB | `cf9e513a` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v11.9.2.14929-jianying-win-x64) |
 | 2026-11-26 | **11.9.1.14906** | 949.7 MiB | `dafbb342` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v11.9.1.14906-jianying-win-x64) |
 | 2026-11-13 | **11.8.0.14778** | 962.2 MiB | `a3849e1f` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v11.8.0.14778-jianying-win-x64) |
 | 2026-11-14 | **11.8.0.14742** | 962.0 MiB | `9e6d7170` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v11.8.0.14742-jianying-win-x64) |
@@ -273,10 +274,11 @@
 | 2026-11-03 | **9.7.0.4153** | 601.9 MiB | `189b2981` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.7.0.4153-capcut-win-arm64) |
 | 2026-11-12 | **Unknown** | 610.3 MiB | `be018962` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/vUnknown-capcut-win-arm64) |
 
-### macOS (25)
+### macOS (26)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 | **10.0.0-beta1.4866** | 1.3 GiB | `41c0baac` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.0.0-beta1.4866-capcut-mac) |
 | 2026-11-19 | **9.9.5-beta1.4830** | 1.3 GiB | `f29a1557` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.9.5-beta1.4830-capcut-mac) |
 | 2026-11-25 | **9.9.0.4841** | 1.3 GiB | `f83b2a06` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.9.0.4841-capcut-mac) |
 | 2026-11-23 | **9.9.0-beta6.4836** | 1.3 GiB | `39ddff05` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.9.0-beta6.4836-capcut-mac) |
