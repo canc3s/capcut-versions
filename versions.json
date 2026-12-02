@@ -2,6 +2,31 @@
  "schema": 1,
  "entries": [
   {
+   "id": "jianying-win-x64-11.9.3.14945",
+   "product": "jianying",
+   "platform": "win-x64",
+   "version": "11.9.3.14945",
+   "url": "https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_3_14945_jianyingpro_0_creatortool.exe",
+   "size": 995946208,
+   "sha256": "41805ff07cba58610beef03cd5bb0a002323f77f904013618799f84095c60013",
+   "release_date": "2026-12-01",
+   "source": "winget",
+   "asset_name": "Jianying_11_9_3_14945_jianyingpro_0_creatortool.exe",
+   "first_seen": "2026-12-02",
+   "released": true,
+   "dead": false,
+   "alternates": [
+    {
+     "source": "winget",
+     "url": "https://lf6-package.vlabstatic.com/obj/faceu-packages/Jianying_11_9_3_14945_jianyingpro_0_creatortool.exe",
+     "sha256": "41805FF07CBA58610BEEF03CD5BB0A002323F77F904013618799F84095C60013",
+     "size": null
+    }
+   ],
+   "last_seen": "2026-12-02",
+   "http_status": 206
+  },
+  {
    "id": "jianying-win-x64-11.9.2.14929",
    "product": "jianying",
    "platform": "win-x64",
@@ -117,7 +142,7 @@
      "size": 1008696008
     }
    ],
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-02"
   },
   {
    "id": "jianying-win-x64-11.7.0.14652",
@@ -3382,7 +3407,7 @@
     }
    ],
    "http_status": 0,
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-02"
   },
   {
    "id": "jianying-win-arm64-11.7.0.14652",
@@ -3424,7 +3449,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "http_status": 0
   },
   {
@@ -3442,7 +3467,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "http_status": 0
   },
   {
@@ -3460,8 +3485,25 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "http_status": 0
+  },
+  {
+   "id": "jianying-android-22.4.0-224001600",
+   "product": "jianying",
+   "platform": "android",
+   "version": "22.4.0",
+   "url": "https://lf9-apk.ugapk.cn/package/apk/videocut/18076_224001600/videocut_360_1775_jianrong_v18076_224001600_2378_1796114432.apk",
+   "size": 492896861,
+   "sha256": "c9f7464ac639911b51bb4baedd20aa788904135d8e536f43b0a4057906725ad3",
+   "release_date": null,
+   "source": "ugapk",
+   "asset_name": "videocut_360_1775_jianrong_v18076_224001600_2378_1796114432.apk",
+   "build": "224001600",
+   "first_seen": "2026-12-02",
+   "released": true,
+   "dead": false,
+   "alternates": []
   },
   {
    "id": "jianying-android-22.3.0-223001600",
@@ -3822,7 +3864,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "http_status": 206
   },
   {
@@ -3840,7 +3882,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "http_status": 206
   },
   {
@@ -7859,7 +7901,7 @@
     }
    ],
    "http_status": 206,
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-02"
   },
   {
    "id": "capcut-win-arm64-9.8.0.4213",
@@ -7894,7 +7936,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "http_status": 206
   },
   {
@@ -7938,7 +7980,24 @@
     }
    ],
    "http_status": 206,
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-02"
+  },
+  {
+   "id": "capcut-mac-10.0.0-beta2.4869",
+   "product": "capcut",
+   "platform": "mac",
+   "version": "10.0.0-beta2.4869",
+   "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_0_0-beta2_4869_capcutpc_beta_creatortool_nosandbox.dmg",
+   "size": 1431856122,
+   "sha256": "8e07285dd13d214c9540b1eeccca943c9904cad3ac593be5b29e4e8d72d026e2",
+   "release_date": null,
+   "source": "capcut-settings",
+   "asset_name": "CapCut_10_0_0-beta2_4869_capcutpc_beta_creatortool_nosandbox.dmg",
+   "first_seen": "2026-12-02",
+   "released": true,
+   "dead": false,
+   "alternates": [],
+   "http_status": 206
   },
   {
    "id": "capcut-mac-10.0.0-beta1.4866",
@@ -7973,7 +8032,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-11-30"
+   "last_seen": "2026-12-02"
   },
   {
    "id": "capcut-mac-9.9.0.4841",
@@ -7990,7 +8049,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "http_status": 206
   },
   {
@@ -8419,5 +8478,5 @@
    "http_status": 206
   }
  ],
- "updated_at": "2026-11-30T23:42:22Z"
+ "updated_at": "2026-12-02T08:17:49Z"
 }
