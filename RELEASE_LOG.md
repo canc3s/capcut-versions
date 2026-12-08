@@ -152,10 +152,11 @@
 | 2026-11-03 | **5.5.0.9965** | 837.1 MiB | `-` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v5.5.0.9965-jianying-mac) |
 | 2026-11-03 | **4.2.0-beta-nvidia** | 902.7 MiB | `-` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v4.2.0-beta-nvidia-jianying-mac) |
 
-### Android (11)
+### Android (12)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-08 | **22.5.0** | 478.8 MiB | `acb2e7d8` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v22.5.0-jianying-android-225001600) |
 | 2026-12-02 | **22.4.0** | 470.1 MiB | `c9f7464a` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v22.4.0-jianying-android-224001600) |
 | 2026-11-24 | **22.3.0** | 465.6 MiB | `e14bfdc6` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v22.3.0-jianying-android-223001600) |
 | 2026-11-17 | **22.2.0** | 462.9 MiB | `9960bdbe` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v22.2.0-jianying-android-222001600) |
