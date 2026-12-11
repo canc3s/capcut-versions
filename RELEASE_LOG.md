@@ -171,10 +171,11 @@
 
 ## CapCut (国际版)
 
-### Windows x64 (94)
+### Windows x64 (95)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-08 | **10.0.0.4298** | 613.5 MiB | `caa8bd7d` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.0.0.4298-capcut-win-x64) |
 | 2026-11-22 | **9.9.0.4252** | 602.5 MiB | `e16ecf18` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.9.0.4252-capcut-win-x64) |
 | 2026-11-10 | **9.8.0.4213** | 597.6 MiB | `0bc1ffb2` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.8.0.4213-capcut-win-x64) |
 | 2026-11-05 | **9.7.1.4203** | 588.4 MiB | `03fd42dc` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.7.1.4203-capcut-win-x64) |
@@ -270,10 +271,11 @@
 | 2026-11-03 | **1.0.5.80** | 333.3 MiB | `1B49A50D` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v1.0.5.80-capcut-win-x64) |
 | 2026-11-12 | **Unknown** | 588.5 MiB | `aa9e41de` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/vUnknown-capcut-win-x64) |
 
-### Windows ARM64 (4)
+### Windows ARM64 (5)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | **10.0.0.4298** | 620.6 MiB | `8f38e639` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.0.0.4298-capcut-win-arm64) |
 | 2026-11-13 | **9.8.0.4213** | 610.3 MiB | `be018962` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.8.0.4213-capcut-win-arm64) |
 | 2026-11-03 | **9.7.0.4156** | 601.9 MiB | `-` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.7.0.4156-capcut-win-arm64) |
 | 2026-11-03 | **9.7.0.4153** | 601.9 MiB | `189b2981` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.7.0.4153-capcut-win-arm64) |
