@@ -30,7 +30,7 @@
      "asset_name": "Jianying_11_9_3_14954_jianyingpro_0_creatortool.exe"
     }
    ],
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "jianying-win-x64-11.9.3.14945",
@@ -3431,7 +3431,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 0,
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "jianying-win-arm64-11.8.0.14742",
@@ -3498,7 +3498,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "http_status": 0
   },
   {
@@ -3516,7 +3516,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "http_status": 0
   },
   {
@@ -3534,7 +3534,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "http_status": 0
   },
   {
@@ -3795,7 +3795,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "capcut-win-x64-9.9.0.4252",
@@ -3972,7 +3972,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "http_status": 206
   },
   {
@@ -3990,7 +3990,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "http_status": 206
   },
   {
@@ -8026,7 +8026,8 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "http_status": 206
+   "http_status": 206,
+   "last_seen": "2026-12-12"
   },
   {
    "id": "capcut-win-arm64-9.8.0.4213",
@@ -8061,7 +8062,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "http_status": 206
   },
   {
@@ -8209,7 +8210,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-11"
+   "last_seen": "2026-12-12"
   },
   {
    "id": "capcut-mac-9.9.0.4841",
@@ -8226,7 +8227,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "http_status": 206
   },
   {
@@ -8655,5 +8656,5 @@
    "http_status": 206
   }
  ],
- "updated_at": "2026-12-11T03:48:51Z"
+ "updated_at": "2026-12-12T03:40:57Z"
 }
