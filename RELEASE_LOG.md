@@ -284,10 +284,11 @@
 | 2026-11-03 | **9.7.0.4153** | 601.9 MiB | `189b2981` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.7.0.4153-capcut-win-arm64) |
 | 2026-11-12 | **Unknown** | 610.3 MiB | `be018962` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/vUnknown-capcut-win-arm64) |
 
-### macOS (32)
+### macOS (33)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-16 | **10.1.0-beta3.4930** | 1.3 GiB | `8c6b3cd0` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.1.0-beta3.4930-capcut-mac) |
 | 2026-12-15 | **10.1.0-beta2.4927** | 1.3 GiB | `2cfbee0a` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.1.0-beta2.4927-capcut-mac) |
 | 2026-12-15 | **10.0.0.4893** | 1.3 GiB | `b4c871a6` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.0.0.4893-capcut-mac) |
 | 2026-12-07 | **10.0.0-beta6.4885** | 1.3 GiB | `8773643a` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.0.0-beta6.4885-capcut-mac) |
