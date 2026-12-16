@@ -21,9 +21,15 @@
      "url": "https://lf6-package.vlabstatic.com/obj/faceu-packages/Jianying_12_0_0_15020_jianyingpro_0_creatortool.exe",
      "sha256": "ECAF5607567648F72DA509EE0480C6034CB4B591AE3D45FB96F8077696FF3FB6",
      "size": null
+    },
+    {
+     "source": "msstore",
+     "url": "https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_12_0_0_15020_jianyingpro_msstore_creatortool.exe",
+     "sha256": "65e0e48b311b30dcf0196caf965cbef2ef6145bdb350632262063445c9932564",
+     "size": null
     }
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "http_status": 206
   },
   {
@@ -3447,6 +3453,23 @@
    "http_status": 0
   },
   {
+   "id": "jianying-win-arm64-12.0.0.15020",
+   "product": "jianying",
+   "platform": "win-arm64",
+   "version": "12.0.0.15020",
+   "url": "https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_12_0_0_15031_jianyingpro_msstore_arm64ec_arm64ec.exe",
+   "size": 1194281152,
+   "sha256": "30f89da5571ea8e9661b35c9ddda65cf0ed1413d19726910ecbcf6fe08b115e9",
+   "release_date": null,
+   "source": "msstore",
+   "asset_name": "Jianying_12_0_0_15031_jianyingpro_msstore_arm64ec_arm64ec.exe",
+   "first_seen": "2026-12-16",
+   "released": true,
+   "dead": false,
+   "alternates": [],
+   "http_status": 206
+  },
+  {
    "id": "jianying-win-arm64-11.9.3.14954",
    "product": "jianying",
    "platform": "win-arm64",
@@ -3529,7 +3552,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "http_status": 0
   },
   {
@@ -3547,7 +3570,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "http_status": 0
   },
   {
@@ -3565,7 +3588,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "http_status": 0
   },
   {
@@ -3843,7 +3866,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "capcut-win-x64-9.9.0.4252",
@@ -4020,7 +4043,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "http_status": 206
   },
   {
@@ -4038,7 +4061,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "http_status": 206
   },
   {
@@ -8075,7 +8098,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "capcut-win-arm64-9.8.0.4213",
@@ -8110,7 +8133,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "http_status": 206
   },
   {
@@ -8171,7 +8194,8 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "http_status": 206
+   "http_status": 206,
+   "last_seen": "2026-12-16"
   },
   {
    "id": "capcut-mac-10.0.0.4893",
@@ -8188,7 +8212,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "http_status": 206
   },
   {
@@ -8293,7 +8317,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "capcut-mac-9.9.0.4841",
@@ -8739,5 +8763,5 @@
    "http_status": 206
   }
  ],
- "updated_at": "2026-12-15T08:03:16Z"
+ "updated_at": "2026-12-16T04:53:30Z"
 }
