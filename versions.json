@@ -2,6 +2,37 @@
  "schema": 1,
  "entries": [
   {
+   "id": "jianying-win-x64-12.1.0.15067",
+   "product": "jianying",
+   "platform": "win-x64",
+   "version": "12.1.0.15067",
+   "url": "https://lf6-package.vlabstatic.com/obj/faceu-packages/Jianying_12_1_0_15067_jianyingpro_0_creatortool.exe",
+   "size": 1213636384,
+   "sha256": "4796a7299e028458459fa9e87408f99596bddfeab3e94c7b6d6fee6b3dc0f870",
+   "release_date": "2026-12-22",
+   "source": "winget",
+   "asset_name": "Jianying_12_1_0_15067_jianyingpro_0_creatortool.exe",
+   "first_seen": "2026-12-23",
+   "released": true,
+   "dead": false,
+   "alternates": [
+    {
+     "source": "winget",
+     "url": "https://lf6-package.vlabstatic.com/obj/faceu-packages/Jianying_12_1_0_15067_jianyingpro_0_creatortool.exe",
+     "sha256": "4796A7299E028458459FA9E87408F99596BDDFEAB3E94C7B6D6FEE6B3DC0F870",
+     "size": null
+    },
+    {
+     "source": "winget",
+     "url": "https://lf3-package.vlabstatic.com/obj/faceu-packages/Jianying_12_1_0_15067_jianyingpro_0_creatortool.exe",
+     "sha256": "4796A7299E028458459FA9E87408F99596BDDFEAB3E94C7B6D6FEE6B3DC0F870",
+     "size": null
+    }
+   ],
+   "last_seen": "2026-12-23",
+   "http_status": 206
+  },
+  {
    "id": "jianying-win-x64-12.0.0.15020",
    "product": "jianying",
    "platform": "win-x64",
@@ -29,7 +60,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "http_status": 206
   },
   {
@@ -3468,7 +3499,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "jianying-win-arm64-11.9.3.14954",
@@ -3553,7 +3584,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "http_status": 0
   },
   {
@@ -3571,7 +3602,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "http_status": 0
   },
   {
@@ -3589,8 +3620,25 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "http_status": 0
+  },
+  {
+   "id": "jianying-android-22.7.0-227001600",
+   "product": "jianying",
+   "platform": "android",
+   "version": "22.7.0",
+   "url": "https://lf9-apk.ugapk.cn/package/apk/videocut/4903_227001600/videocut_1001242b_v4903_227001600_1174_1797992971.apk",
+   "size": 395802030,
+   "sha256": "660b9c199a38807f45ae30018c0812c1e573d4d51f0d0770181d8125fc8e01ca",
+   "release_date": null,
+   "source": "ugapk",
+   "asset_name": "videocut_1001242b_v4903_227001600_1174_1797992971.apk",
+   "build": "227001600",
+   "first_seen": "2026-12-23",
+   "released": true,
+   "dead": false,
+   "alternates": []
   },
   {
    "id": "jianying-android-22.6.0-226001600",
@@ -3828,6 +3876,48 @@
    "http_status": 206
   },
   {
+   "id": "capcut-win-x64-10.1.0.4336",
+   "product": "capcut",
+   "platform": "win-x64",
+   "version": "10.1.0.4336",
+   "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0_4336_capcutpc_0_creatortool.exe",
+   "size": 625315776,
+   "sha256": "533880d5f2298f04f83180372b83eb8babf2fc2530332d444a6bee482f32e1a0",
+   "release_date": "2026-12-19",
+   "source": "winget",
+   "asset_name": "CapCut_10_1_0_4336_capcutpc_0_creatortool.exe",
+   "first_seen": "2026-12-23",
+   "released": true,
+   "dead": false,
+   "alternates": [
+    {
+     "source": "winget",
+     "url": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/packages/CapCut_10_1_0_4336_capcutpc_0_creatortool.exe",
+     "sha256": "533880D5F2298F04F83180372B83EB8BABF2FC2530332D444A6BEE482F32E1A0",
+     "size": null
+    },
+    {
+     "source": "winget",
+     "url": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/packages/CapCut_10_1_0_4336_capcutpc_0.exe",
+     "sha256": null,
+     "size": null
+    },
+    {
+     "source": "winget",
+     "url": "https://sf16-web-tos-buz.capcutcdn-us.com/obj/capcut-web-buz-tx/packages/CapCut_split_10_1_0_4336_capcutpc_0.exe",
+     "sha256": null,
+     "size": null
+    },
+    {
+     "source": "msstore",
+     "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0_4336_capcutpc_msstore_creatortool.exe",
+     "sha256": "d0bc3ffaa468f42eebeb51565b0955d3537614650b7385126da25325f4c81070",
+     "size": null
+    }
+   ],
+   "last_seen": "2026-12-23"
+  },
+  {
    "id": "capcut-win-x64-10.0.0.4298",
    "product": "capcut",
    "platform": "win-x64",
@@ -4044,7 +4134,7 @@
      "size": null
     }
    ],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "http_status": 206
   },
   {
@@ -4062,7 +4152,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "http_status": 206
   },
   {
@@ -8084,6 +8174,23 @@
    "last_seen": "2026-12-10"
   },
   {
+   "id": "capcut-win-arm64-10.1.0.4336",
+   "product": "capcut",
+   "platform": "win-arm64",
+   "version": "10.1.0.4336",
+   "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_10_1_0_4344_capcutpc_msstore_arm64ec_arm64ec.exe",
+   "size": 638873888,
+   "sha256": "1f4608850dfe944201582027033dbeee885297a7445d95198405814e6b29e7b6",
+   "release_date": null,
+   "source": "msstore",
+   "asset_name": "CapCut_10_1_0_4344_capcutpc_msstore_arm64ec_arm64ec.exe",
+   "first_seen": "2026-12-23",
+   "released": true,
+   "dead": false,
+   "alternates": [],
+   "http_status": 206
+  },
+  {
    "id": "capcut-win-arm64-10.0.0.4298",
    "product": "capcut",
    "platform": "win-arm64",
@@ -8134,7 +8241,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "http_status": 206
   },
   {
@@ -8196,7 +8303,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   {
    "id": "capcut-mac-10.1.0-beta5.4941",
@@ -8283,7 +8390,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "http_status": 206
   },
   {
@@ -8834,5 +8941,5 @@
    "http_status": 206
   }
  ],
- "updated_at": "2026-12-22T17:39:50Z"
+ "updated_at": "2026-12-23T17:50:10Z"
 }
