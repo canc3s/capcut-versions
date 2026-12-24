@@ -138,10 +138,11 @@
 | 2026-11-03 | **2.0.0.4048** | 345.7 MiB | `9AB919F6` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v2.0.0.4048-jianying-win-x64) |
 | 2026-11-03 | **1.7.0.3739** | 342.2 MiB | `074291AE` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v1.7.0.3739-jianying-win-x64) |
 
-### Windows ARM64 (5)
+### Windows ARM64 (6)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | **12.1.0.15067** | 1.1 GiB | `30f89da5` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v12.1.0.15067-jianying-win-arm64) |
 | 2026-12-16 | **12.0.0.15020** | 1.1 GiB | `30f89da5` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v12.0.0.15020-jianying-win-arm64) |
 | 2026-12-03 | **11.9.3.14954** | 945.4 MiB | `90067a45` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v11.9.3.14954-jianying-win-arm64) |
 | 2026-11-14 | **11.8.0.14742** | 945.4 MiB | `90067a45` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v11.8.0.14742-jianying-win-arm64) |
