@@ -156,10 +156,11 @@
 | 2026-11-03 | **5.5.0.9965** | 837.1 MiB | `-` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v5.5.0.9965-jianying-mac) |
 | 2026-11-03 | **4.2.0-beta-nvidia** | 902.7 MiB | `-` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v4.2.0-beta-nvidia-jianying-mac) |
 
-### Android (14)
+### Android (15)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | **22.8.0** | 379.1 MiB | `27e273f3` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v22.8.0-jianying-android-228001600) |
 | 2026-12-23 | **22.7.0** | 377.5 MiB | `660b9c19` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v22.7.0-jianying-android-227001600) |
 | 2026-12-15 | **22.6.0** | 481.7 MiB | `ad8c7b05` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v22.6.0-jianying-android-226001600) |
 | 2026-12-08 | **22.5.0** | 478.8 MiB | `acb2e7d8` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v22.5.0-jianying-android-225001600) |
@@ -289,10 +290,11 @@
 | 2026-11-03 | **9.7.0.4153** | 601.9 MiB | `189b2981` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v9.7.0.4153-capcut-win-arm64) |
 | 2026-11-12 | **Unknown** | 610.3 MiB | `be018962` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/vUnknown-capcut-win-arm64) |
 
-### macOS (37)
+### macOS (38)
 
 | 日期 | 版本 | 大小 | SHA256 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | **10.2.0-beta2.5016** | 1.4 GiB | `2218d6c1` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.2.0-beta2.5016-capcut-mac) |
 | 2026-12-28 | **10.2.0-beta1.5013** | 1.5 GiB | `01c9975a` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.2.0-beta1.5013-capcut-mac) |
 | 2026-12-17 | **10.1.5-beta1.4931** | 1.4 GiB | `e39006df` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.1.5-beta1.4931-capcut-mac) |
 | 2026-12-18 | **10.1.0-beta5.4941** | 1.3 GiB | `a7892178` | [Release](https://github.com/canc3s/capcut-versions/releases/tag/v10.1.0-beta5.4941-capcut-mac) |
