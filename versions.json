@@ -35,7 +35,7 @@
      "size": null
     }
    ],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "http_status": 206
   },
   {
@@ -3505,7 +3505,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "jianying-win-arm64-12.0.0.15020",
@@ -3608,7 +3608,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "http_status": 0
   },
   {
@@ -3626,7 +3626,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "http_status": 0
   },
   {
@@ -3644,7 +3644,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "http_status": 0
   },
   {
@@ -3956,7 +3956,7 @@
      "size": null
     }
    ],
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "capcut-win-x64-10.0.0.4298",
@@ -4175,7 +4175,7 @@
      "size": null
     }
    ],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "http_status": 206
   },
   {
@@ -4193,7 +4193,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "http_status": 206
   },
   {
@@ -8230,7 +8230,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "capcut-win-arm64-10.0.0.4298",
@@ -8283,7 +8283,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "http_status": 206
   },
   {
@@ -8345,7 +8345,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "capcut-mac-10.2.0-beta3.5020",
@@ -8414,7 +8414,7 @@
    "dead": false,
    "alternates": [],
    "http_status": 206,
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   {
    "id": "capcut-mac-10.1.0-beta5.4941",
@@ -8501,7 +8501,7 @@
    "released": true,
    "dead": false,
    "alternates": [],
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "http_status": 206
   },
   {
@@ -9052,5 +9052,5 @@
    "http_status": 206
   }
  ],
- "updated_at": "2027-01-01T18:27:53Z"
+ "updated_at": "2027-01-02T17:03:01Z"
 }
